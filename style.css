@@ -1,0 +1,110 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 20px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    color: whitesmoke;              
+    background-color:blue;    
+    border: none;              
+    border-radius: 10px;       
+    font-weight: bold;
+}
+
+button {
+    background-color: #087fff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.hei{
+    color: rgb(255, 255, 255);
+}
+
+#si{
+    color: white;
+    text-align: center;
+    font-size: 35px;
+    font-family:  Cochin, Georgia, Times, 'Times New Roman', seri
+     
+}
+
+.body{
+    background-color:black;
+}
+
+.ron{
+    text-align: left;
+    color: blue ;
+}
+.eja{
+    text-align: left;
+    color: white;
+}
+.k{
+    text-align: left;
+    color: blue;
+}
+.o{
+    text-align: left;
+    color: white;
+}
+.drammen{
+    text-align: center;
+    color: rgb(47, 47, 109);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin;
+} 
+
+
+.bilde{
+    height: 500px;
+    background-image:url(bilde.jpg);
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-bottom:;
+
+
+}
+
+   
+body{
+     height: 500px;
+    background-image:url(bilde.jpg);
+    background-size:cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed
+;
+}
+
+.tall{
+    text-align: left;
+}
+
+.box{
+    width: 150  px;
+}
+    ba
+}
+
+
+
+
